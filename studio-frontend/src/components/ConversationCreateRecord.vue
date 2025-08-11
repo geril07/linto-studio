@@ -33,7 +33,7 @@
   </div> -->
 </template>
 <script>
-import WebVoiceSDK from "@linto-ai/webvoicesdk"
+// import WebVoiceSDK from "@linto-ai/webvoicesdk"
 import EMPTY_FIELD from "@/const/emptyField.js"
 import { audioDuration } from "@/tools/audioDuration.js"
 
@@ -56,8 +56,8 @@ export default {
     }
   },
   created() {
-    this.recorder = new WebVoiceSDK.Recorder()
-    this.mic = new WebVoiceSDK.Mic()
+    // this.recorder = new WebVoiceSDK.Recorder()
+    // this.mic = new WebVoiceSDK.Mic()
   },
   methods: {
     select() {

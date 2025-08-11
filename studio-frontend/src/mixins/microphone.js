@@ -1,4 +1,4 @@
-import WebVoiceSDK from "@linto-ai/webvoicesdk"
+// import WebVoiceSDK from "@linto-ai/webvoicesdk"
 
 export const microphoneMixin = {
   data() {
@@ -16,19 +16,19 @@ export const microphoneMixin = {
   },
   methods: {
     initMicrophone() {
-      this.recorder = new WebVoiceSDK.Recorder()
-      this.downSampler = new WebVoiceSDK.DownSampler({
-        targetSampleRate: 16000,
-        targetFrameSize: 4096,
-        Int16Convert: true,
-      })
-      this.mic = new WebVoiceSDK.Mic({
-        frameSize: 4096,
-      })
-      this.vad = new WebVoiceSDK.Vad({
-        threshold: 0.85,
-        timeAfterStop: 1000,
-      })
+      // this.recorder = new WebVoiceSDK.Recorder()
+      // this.downSampler = new WebVoiceSDK.DownSampler({
+      //   targetSampleRate: 16000,
+      //   targetFrameSize: 4096,
+      //   Int16Convert: true,
+      // })
+      // this.mic = new WebVoiceSDK.Mic({
+      //   frameSize: 4096,
+      // })
+      // this.vad = new WebVoiceSDK.Vad({
+      //   threshold: 0.85,
+      //   timeAfterStop: 1000,
+      // })
       this.vad.addEventListener("speakingStatus", this.p_onVadEvent.bind(this))
     },
     p_close() {

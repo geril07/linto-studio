@@ -11,11 +11,11 @@ import { apiGetQuickSession } from "@/api/session.js"
 
 const defaultComponents = {
   AppHeader: () => import("@/components/AppHeader.vue"),
-  AppNotif: () => import("@/components/AppNotif"),
+  AppNotif: () => import("@/components/AppNotif.vue"),
 }
 
 const componentsWithoutHeader = {
-  AppNotif: () => import("@/components/AppNotif"),
+  AppNotif: () => import("@/components/AppNotif.vue"),
 }
 
 // it's **not** a boolean do describe if the component is displayed or not

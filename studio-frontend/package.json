@@ -16,9 +16,12 @@
   "scripts": {
     "serve-local": "vue-cli-service serve --mode=local",
     "serve-dev": "vue-cli-service serve --mode=development",
-    "dev": "vue-cli-service serve --mode=development",
+    "dev": "vite",
+    "dev:cli": "vue-cli-service serve --mode=development",
     "serve-prod": "vue-cli-service serve --mode=production --port=80 --host=${VUE_APP_HOST}",
-    "build": "vue-cli-service build --mode=production",
+    "build": "vite build",
+    "build:cli": "vue-cli-service build --mode=production",
+    "preview": "vite preview --port 80 --host",
     "lint": "eslint --ext .js,.vue --ignore-path .gitignore --fix src",
     "test:lint": "eslint --ext .js,.vue src",
     "format": "prettier src/ public/  --write",
@@ -51,14 +54,9 @@
     "@tiptap/extension-table-row": "^2.11.5",
     "@tiptap/pm": "^2.11.5",
     "@tiptap/starter-kit": "^2.11.5",
-    "@vue/cli-plugin-babel": "^5.0.4",
-    "@vue/cli-plugin-router": "^5.0.4",
-    "@vue/cli-plugin-vuex": "^5.0.4",
-    "@vue/cli-service": "^5.0.4",
     "@vue/compiler-sfc": "^3.0.0",
     "@vue/eslint-config-prettier": "^6.0.0",
     "axios": "^0.27.2",
-    "babel-eslint": "^10.1.0",
     "codemirror": "^6.0.1",
     "debounce": "^1.2.1",
     "debug": "^4.3.4",
@@ -88,14 +86,14 @@
     "yjs": "^13.5.41"
   },
   "devDependencies": {
-    "@babel/plugin-syntax-import-assertions": "^7.18.6",
+    "@vitejs/plugin-vue2": "^2.3.3",
     "ava": "^4.3.3",
     "browser-env": "^3.3.0",
     "c8": "^8.0.1",
     "nodemon": "^2.0.19",
     "prettier": "^3.3.3",
-    "sass": "^1.77.4",
-    "sass-loader": "^14.2.1",
+    "typescript": "5.9.2",
+    "vite": "^5.4.0",
     "vue-i18n": "^8.27.2"
   }
 }
